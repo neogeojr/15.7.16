@@ -1,0 +1,30 @@
+body {
+  background-color: black;
+  font-size: 1.5em;
+  font-weight: bold;
+  color: rgb(25, 0, 255);
+  text-align: center;
+}
+
+span {
+  color: red;
+}
+
+.card-pile {
+  position: relative;
+  width: 320px;
+  height: 320px;
+  margin: 40px auto;
+}
+
+.card {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 120px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+
+  transform-origin: 0% 100%;
+  transition: transform 300ms ease;
+  transform: translate(0, -100%) rotate(var(--angle));
+}
